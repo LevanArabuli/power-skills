@@ -1,0 +1,11 @@
+{
+  "name": "critical-review",
+  "description": "Adversarial-collaboration code review of current changes — catches AI mistakes, gaps, and improvements; compares the diff to a plan-mode plan when one exists.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Levan Arabuli",
+    "url": "https://github.com/LevanArabuli"
+  },
+  "homepage": "https://github.com/LevanArabuli/power-skills",
+  "repository": "https://github.com/LevanArabuli/power-skills"
+}

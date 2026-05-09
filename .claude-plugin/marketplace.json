@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "power-skills",
+  "version": "0.1.0",
+  "description": "Power-user skills and slash commands for Claude Code.",
+  "owner": {
+    "name": "Levan Arabuli",
+    "url": "https://github.com/LevanArabuli"
+  },
+  "plugins": [
+    {
+      "name": "critical-review",
+      "description": "Adversarial-collaboration code review of current changes — catches AI mistakes, gaps, and improvements; compares the diff to a plan-mode plan when one exists.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Levan Arabuli",
+        "url": "https://github.com/LevanArabuli"
+      },
+      "source": "./plugins/critical-review",
+      "category": "productivity",
+      "tags": ["code-review", "review", "ai-review", "plan-mode", "quality"]
+    }
+  ]
+}
